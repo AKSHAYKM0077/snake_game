@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "a:/45eb7fb2d03dc312d10500fab4d49695-42f6bd8e39d76b2af0f95392733e5b35b664245c/45eb7fb2d03dc312d10500fab4d49695-42f6bd8e39d76b2af0f95392733e5b35b664245c",
+      "program": "a:/45eb7fb2d03dc312d10500fab4d49695-42f6bd8e39d76b2af0f95392733e5b35b664245c/45eb7fb2d03dc312d10500fab4d49695-42f6bd8e39d76b2af0f95392733e5b35b664245c/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
